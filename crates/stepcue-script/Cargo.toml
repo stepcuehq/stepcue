@@ -1,0 +1,13 @@
+[package]
+name = "stepcue-script"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Parser for StepCue step scripts: Markdown with SAY / SHOW / RUN / EXPECT steps"
+keywords = ["teleprompter", "markdown", "parser", "screencast"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
